@@ -1,0 +1,10 @@
+1. Total 87,396 booking records were analyzed.
+2. City Hotel received 53,428 bookings.
+3. Resort Hotel received 33,968 bookings.
+4. Total 24,025 bookings were cancelled.
+5. Overall cancellation rate was approximately 27.49%.
+6. City Hotel cancellation rate was approximately 30.04%.
+7. Resort Hotel cancellation rate was approximately 23.48%.
+8. Average ADR was 106.34.
+9. Average customer stay duration was 3.63 nights.
+10. Average booking lead time was 79.89 days.
