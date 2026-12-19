@@ -1,24 +1,30 @@
-# Hotel Booking Analysis Using Python
+# Hotel Booking Analysis Using Python and SQL
 
 ## Project Overview
-This project analyzes hotel booking data to understand booking trends, cancellation patterns, market segments, and revenue estimates.
 
-The analysis was performed using Python and its data analysis and visualization libraries.
+This project focuses on analyzing hotel booking data to understand booking trends, cancellation patterns, customer preferences, and estimated revenue.
+
+Python was used for data cleaning, exploratory data analysis (EDA), and data visualization. SQL was used with MySQL Workbench to perform business analysis and answer important business questions.
 
 ## Dataset Information
-- Original Rows: 119,390
+
+- Original Records: 119,390
 - Total Columns: 32
-- Final Cleaned Rows: 87,396
+- Final Cleaned Records: 87,396
 - Duplicate Records Removed: 31,994
 
 ## Tools and Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
+- SQL
+- MySQL Workbench
 - Jupyter Notebook
 
 ## Data Cleaning
+
 The following data cleaning steps were performed:
 
 - Checked missing values in the dataset.
@@ -29,84 +35,118 @@ The following data cleaning steps were performed:
 - Created and saved the cleaned dataset as a CSV file.
 - Checked the final dataset shape, remaining duplicates, and missing values.
 
-Note: Missing values in the Agent and Company columns were not filled.
+**Note:** Missing values in the Agent and Company columns were not filled.
 
 ## Exploratory Data Analysis (EDA)
 
-The following analysis was performed:
+Exploratory Data Analysis was performed using Python to understand:
 
-1. Basic Business Analysis
-2. Booking Cancellation Analysis
-3. Hotel-wise Cancellation Analysis
-4. Monthly Booking Analysis
-5. Country-wise Booking Analysis
-6. Market Segment Analysis
-7. Estimated Revenue Analysis
-8. Revenue Analysis using Non-Cancelled Bookings
-9. Hotel-wise Revenue Analysis
-10. Monthly Booking Cancellation Analysis
+- Basic booking statistics
+- Hotel-wise booking trends
+- Booking cancellation patterns
+- Monthly booking trends
+- Country-wise bookings
+- Market segment analysis
+- Estimated revenue analysis
+- Non-cancelled booking analysis
+- Hotel-wise revenue analysis
+- Monthly booking cancellation patterns
+
+## SQL Analysis
+
+SQL analysis was performed using MySQL Workbench.
+
+A total of 20 SQL queries were created to analyze:
+
+1. Total Booking Records
+2. Hotel-wise Bookings
+3. Booking Cancellation Status
+4. Average ADR
+5. Hotel-wise Average ADR
+6. Monthly Booking Analysis
+7. Top 10 Countries by Bookings
+8. Cancellation Rate by Hotel
+9. Market Segment Analysis
+10. Customer Type Analysis
+11. Repeat Guest Analysis
+12. Deposit Type Analysis
+13. Average Stay Duration
+14. Meal Preference Analysis
+15. Average Lead Time
+16. Weekday vs Weekend Nights
+17. Special Requests Analysis
+18. Parking Requirements Analysis
+19. Guest-wise Analysis
+20. Estimated Revenue by Hotel
 
 ## Key Findings
 
 ### Booking Analysis
-- Total Bookings: 87,396
+
+- Total Booking Records: 87,396
 - City Hotel Bookings: 53,428
 - Resort Hotel Bookings: 33,968
 
 ### Cancellation Analysis
+
 - Cancelled Bookings: 24,025
-- Successful Bookings: 63,371
+- Non-Cancelled Bookings: 63,371
 - Overall Cancellation Rate: 27.49%
 
 ### Hotel-wise Cancellation Rate
+
 - City Hotel: 30.04%
 - Resort Hotel: 23.48%
 
-### Monthly Booking Analysis
+### Booking Trends
+
 - August recorded 11,257 bookings.
+- City Hotel received more bookings than Resort Hotel.
 
-### Market Segment Analysis
-- Online TA: 51,618 bookings
-- Offline TA/TO: 13,889 bookings
-- Direct: 11,804 bookings
-- Groups: 4,942 bookings
+### Other Findings
 
-### Revenue Analysis
-- Estimated Revenue: 34,460,939.31
 - Average ADR: 106.34
-- Revenue from Non-Cancelled Bookings: 22,976,896.33
-- City Hotel Revenue: 12,159,645.91
-- Resort Hotel Revenue: 10,817,250.42
+- Average Customer Stay Duration: 3.63 nights
+- Average Booking Lead Time: 79.89 days
 
 ## Data Visualization
-Matplotlib was used to create:
-- Monthly Hotel Bookings Bar Chart
-- Top 10 Countries by Hotel Bookings Bar Chart
-- Market Segment Pie Chart
-- Actual Revenue by Hotel Bar Chart
-- Monthly Booking Cancellation Bar Chart
+
+Matplotlib was used for data visualization as part of the exploratory data analysis.
 
 ## Business Insights
+
 - City Hotel has a higher cancellation rate than Resort Hotel.
-- Online TA is the largest market segment by booking count.
+- City Hotel received more bookings than Resort Hotel.
 - August recorded the highest booking count among the displayed monthly results.
-- City Hotel generated higher estimated revenue than Resort Hotel.
+- The overall booking cancellation rate was approximately 27.49%.
 
-## Revenue Calculation
-Revenue was calculated using:
+## Estimated Revenue Calculation
 
-Revenue = ADR × Total Stay Nights
+Estimated revenue was calculated using:
 
-For the non-cancelled booking analysis, only records where `is_canceled = 0` were considered.
+**Estimated Revenue = ADR × Total Stay Nights**
 
-These figures are dataset-based estimates and not verified financial records.
+The SQL estimated revenue by hotel includes cancelled bookings.
+
+**Note:** These values are dataset-based estimates and do not represent actual collected revenue.
 
 ## Conclusion
-This project provided practical experience in data cleaning, data manipulation, exploratory data analysis, and data visualization using Python.
 
-It helped identify hotel booking trends, cancellation patterns, market segments, and revenue estimates.
+This project provided practical experience in data cleaning, data manipulation, exploratory data analysis, SQL querying, and data visualization.
+
+By using Python and SQL, the project helped identify important hotel booking trends, cancellation patterns, customer behavior, and business insights.
 
 ## Project Files
-- Hotel_Booking_Analysis.ipynb – Jupyter Notebook containing the analysis and Python code.
-- README.md – Project documentation.
-- hotel_booking_cleaned.csv – Cleaned dataset generated by the notebook.
+
+- `Hotel_Booking_Analysis.ipynb` – Jupyter Notebook containing Python code and analysis.
+- `Hotel_Booking_Analysis.sql` – SQL queries used for business analysis.
+- `Hotel_Booking_Insights.txt` – Key findings and business insights.
+- `hotel_booking_cleaned.csv` – Cleaned dataset.
+- `hotel_bookings.csv` – Original dataset.
+- `README.md` – Project documentation.
+
+## About
+
+**Project:** Hotel Booking Analysis Using Python and SQL
+
+**Skills Demonstrated:** Python, SQL, MySQL, Pandas, NumPy, Matplotlib, Data Cleaning, EDA, and Business Analysis.
